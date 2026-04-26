@@ -1,0 +1,179 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+.header {
+  background:#2c3e50;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.header h1 {
+  margin: 0;
+}
+
+.tabla {
+  margin-top: 20px;
+}
+
+.tabla {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  grid-auto-rows: 60px;
+  gap: 5px;
+  justify-content: center;
+}
+
+.elemento {
+  border: 1px solid black;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  background: #f5f5f5;
+}
+
+.elemento:hover {
+  background: lightblue;
+}
+
+.numero {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  font-size: 10px;
+}
+
+.nombre {
+  position: absolute;
+  bottom: 3px;
+  font-size: 9px;
+  text-align: center;
+  width: 100%;
+}
+
+.elemento {
+  flex-direction: column;
+}
+
+.simbolo {
+  font-size: 18px;
+}
+
+
+.info {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border: 2px solid black;
+  padding: 20px;
+  width: 300px;
+
+  max-height: 400px; 
+  overflow-y: auto;  
+}
+
+.info::-webkit-scrollbar {
+  width: 6px;
+}
+
+.info::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+.oculto {
+  display: none;
+}
+
+.info p {
+  margin: 5px 0;
+  text-align: left;
+}
+
+.info img {
+  width: 120px;
+  margin-top: 10px;
+  border-radius: 8px;
+}
+
+.cerrar {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.cerrar:hover {
+  color: red;
+}
+
+
+.alcalino {
+  background: #f4d03f;
+}
+
+.alcalinoterreo {
+  background: #f5b041;
+}
+
+.transicion {
+  background: #5dade2;
+}
+
+.metaloide {
+  background: #58d68d;
+}
+
+.no-metal {
+  background: #85929e;
+}
+
+.halogeno {
+  background: #af7ac5;
+}
+
+.gas-noble {
+  background: #ec7063;
+}
+
+.lantanido {
+  background: #48c9b0;
+}
+
+.actinido {
+  background: #f1948a;
+}
+
+.creditos {
+  margin-top: 40px;
+  padding: 20px;
+  background: #f4f4f4;
+  border-top: 2px solid #ccc;
+  text-align: center;
+  font-size: 14px;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+}
+
+.logo {
+  height: 50px; 
+}
+
+.creditos p {
+  margin: 5px 0;
+}
